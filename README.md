@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://sapraul.com"><img src="assets/banner.jpg" alt="SAP Integration Suite, ABAP, BTP and AI. Integrating SAP systems, extending them with ABAP and AI. Guides and code on sapraul.com" width="100%" /></a>
+  <a href="https://sapraul.com"><img src="banner.jpg" alt="SAP Integration Suite, ABAP, BTP and AI. Integrating SAP systems, extending them with ABAP and AI. Guides and code on sapraul.com" width="100%" /></a>
 </p>
 
 <h1 align="center">Hi, I'm Raul Rodriguez 👋</h1>
