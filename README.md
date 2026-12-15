@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://sapraul.com"><img src="banner.jpg" alt="SAP Integration Suite, ABAP, BTP and AI. Integrating SAP systems, extending them with ABAP and AI. Blog and code on sapraul.com" width="100%" /></a>
+  <a href="https://sapraul.com"><img src="banner.jpg" alt="SAP Integration Suite, ABAP, BTP and AI. Integrating SAP systems, extending them with ABAP and AI. Blog on sapraul.com" width="100%" /></a>
 </p>
 
 <h1 align="center">Hi, I'm Raul Rodriguez 👋</h1>
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sapraul.com"><img src="https://img.shields.io/badge/sapraul.com-Blog_%26_code-0A6ED1?style=for-the-badge&logo=wordpress&logoColor=white" alt="sapraul.com" /></a><br/>
+  <a href="https://sapraul.com/blog"><img src="https://img.shields.io/badge/Blog-sapraul.com%2Fblog-0A6ED1?style=for-the-badge&logo=wordpress&logoColor=white" alt="Blog: sapraul.com/blog" /></a><br/>
   <a href="https://www.linkedin.com/in/raulalejandrorod"><img src="https://img.shields.io/badge/LinkedIn-Raul_Rodriguez-0A66C2?style=for-the-badge" alt="LinkedIn" /></a><br/>
   <a href="https://www.youtube.com/@sapraul"><img src="https://img.shields.io/badge/YouTube-@sapraul-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a><br/>
   <a href="https://x.com/sapraul"><img src="https://img.shields.io/badge/X-@sapraul-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
@@ -66,6 +66,8 @@ Code from my hands-on SAP builds. Each hands-on post on [sapraul.com](https://sa
 - [SAP Business AI](https://sapraul.com/sapai1/)
 - [OData in SAP](https://sapraul.com/odata1/)
 <!-- BLOG-POST-LIST:END -->
+
+➡️ [All posts on sapraul.com/blog](https://sapraul.com/blog)
 
 ## 🌍 Industries I've worked in
 
