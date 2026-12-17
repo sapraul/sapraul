@@ -60,11 +60,11 @@ Code from my hands-on SAP builds. Each hands-on post on [sapraul.com](https://sa
 ## 📝 Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [SAP Integration Suite in one picture: every capability and when to use it](https://sapraul.com/is2/)
 - [Achievement Unlocked: Master in SAP Integration Suite](https://sapraul.com/is1/)
 - [SAP Data Migration Cockpit](https://sapraul.com/dmc1/)
 - [SAP Clean Core](https://sapraul.com/cleancore1/)
 - [SAP Business AI](https://sapraul.com/sapai1/)
-- [OData in SAP](https://sapraul.com/odata1/)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [All posts on sapraul.com/blog](https://sapraul.com/blog)
